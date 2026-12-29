@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:18:25.288Z",
+  "generated_at": "2026-12-29T09:29:08.516Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -26,6 +26,19 @@
       "last_pushed_at": "2026-12-29T08:18:24.290Z",
       "language": "python",
       "lines": 41
+    },
+    "problem:415": {
+      "kind": "problem",
+      "id": "415",
+      "title": "Roofline Model Analysis for GPU Operations",
+      "difficulty": "medium",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/415",
+      "path": "problems/0415-roofline-model-analysis-for-gpu-operations",
+      "first_solved_at": "2026-12-29T09:29:06.706Z",
+      "last_pushed_at": "2026-12-29T09:29:06.706Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }

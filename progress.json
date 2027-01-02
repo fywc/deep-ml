@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:21:04.441Z",
+  "generated_at": "2027-01-02T08:25:44.531Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -195,6 +195,19 @@
       "last_pushed_at": "2027-01-02T08:21:00.946Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:405": {
+      "kind": "problem",
+      "id": "405",
+      "title": "Multi-Head Latent Attention (MLA)",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/405",
+      "path": "problems/0405-multi-head-latent-attention-mla",
+      "first_solved_at": "2027-01-02T08:25:40.954Z",
+      "last_pushed_at": "2027-01-02T08:25:40.954Z",
+      "language": "python",
+      "lines": 53
     }
   }
 }

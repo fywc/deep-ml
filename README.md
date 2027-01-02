@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**25** solved · 24 problems · 0 labs · 0 math · 1 intuition
+**26** solved · 25 problems · 0 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Analyzing Memory Fragmentation in LLM Serving](https://www.deep-ml.com/problems/495) | easy | 2027-01-02 | [solution](problems/0495-analyzing-memory-fragmentation-in-llm-serving) |
 | [Calculate P50/P95/P99 Latency Percentiles](https://www.deep-ml.com/problems/293) | easy | 2026-12-29 | [solution](problems/0293-calculate-p50-p95-p99-latency-percentiles) |
+| [Compare Naive vs Stable Softmax for Attention Scores](https://www.deep-ml.com/problems/962) | easy | 2027-01-02 | [solution](problems/0962-compare-naive-vs-stable-softmax-for-attention-scores) |
 | [GPU Ops:Byte Ratio Calculation from Spec Sheet](https://www.deep-ml.com/problems/421) | easy | 2026-12-29 | [solution](problems/0421-gpu-ops-byte-ratio-calculation-from-spec-sheet) |
 | [KV Cache Size Estimator for MLA vs MHA vs GQA](https://www.deep-ml.com/problems/1012) | easy | 2027-01-02 | [solution](problems/1012-kv-cache-size-estimator-for-mla-vs-mha-vs-gqa) |
 | [Prefix Cache Hit Rate Calculator](https://www.deep-ml.com/problems/434) | easy | 2027-01-02 | [solution](problems/0434-prefix-cache-hit-rate-calculator) |

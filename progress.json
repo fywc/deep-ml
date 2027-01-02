@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:46:23.740Z",
+  "generated_at": "2027-01-02T08:16:12.922Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -169,6 +169,19 @@
       "last_pushed_at": "2027-01-02T07:46:19.989Z",
       "language": "python",
       "lines": 43
+    },
+    "problem:1011": {
+      "kind": "problem",
+      "id": "1011",
+      "title": "Pre-allocated Sliding KV Cache Update",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1011",
+      "path": "problems/1011-pre-allocated-sliding-kv-cache-update",
+      "first_solved_at": "2027-01-02T08:16:09.418Z",
+      "last_pushed_at": "2027-01-02T08:16:09.418Z",
+      "language": "python",
+      "lines": 52
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T15:17:01.580Z",
+  "generated_at": "2027-01-02T15:20:46.289Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -312,6 +312,19 @@
       "last_pushed_at": "2027-01-02T15:17:00.533Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:426": {
+      "kind": "problem",
+      "id": "426",
+      "title": "Post-Training Quantization with Per-Channel Scale Factors",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/426",
+      "path": "problems/0426-post-training-quantization-with-per-channel-scale-factors",
+      "first_solved_at": "2027-01-02T15:20:45.261Z",
+      "last_pushed_at": "2027-01-02T15:20:45.261Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }

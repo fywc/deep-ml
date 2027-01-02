@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**24** solved · 23 problems · 0 labs · 0 math · 1 intuition
+**25** solved · 24 problems · 0 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -29,6 +29,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Request Batching for Inference](https://www.deep-ml.com/problems/297) | medium | 2027-01-02 | [solution](problems/0297-implement-request-batching-for-inference) |
 | [Kernel Fusion Memory Savings Calculator](https://www.deep-ml.com/problems/424) | medium | 2027-01-02 | [solution](problems/0424-kernel-fusion-memory-savings-calculator) |
 | [KV Cache for Efficient Autoregressive Attention](https://www.deep-ml.com/problems/376) | medium | 2026-12-31 | [solution](problems/0376-kv-cache-for-efficient-autoregressive-attention) |
+| [Post-Training Quantization with Per-Channel Scale Factors](https://www.deep-ml.com/problems/426) | medium | 2027-01-02 | [solution](problems/0426-post-training-quantization-with-per-channel-scale-factors) |
 | [Preemption Strategies: Swapping vs Recomputation](https://www.deep-ml.com/problems/497) | medium | 2027-01-02 | [solution](problems/0497-preemption-strategies-swapping-vs-recomputation) |
 | [Roofline Model Analysis for GPU Operations](https://www.deep-ml.com/problems/415) | medium | 2026-12-29 | [solution](problems/0415-roofline-model-analysis-for-gpu-operations) |
 | [Manual Backprop Through Cross-Entropy Intermediates](https://www.deep-ml.com/problems/997) | hard | 2026-12-31 | [solution](problems/0997-manual-backprop-through-cross-entropy-intermediates) |

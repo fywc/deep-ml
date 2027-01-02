@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:50:38.185Z",
+  "generated_at": "2027-01-02T13:54:36.304Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -273,6 +273,19 @@
       "last_pushed_at": "2027-01-02T13:50:36.974Z",
       "language": "python",
       "lines": 53
+    },
+    "problem:449": {
+      "kind": "problem",
+      "id": "449",
+      "title": "Autoscaling Replica Simulator with SLA Tracking",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/449",
+      "path": "problems/0449-autoscaling-replica-simulator-with-sla-tracking",
+      "first_solved_at": "2027-01-02T13:54:35.371Z",
+      "last_pushed_at": "2027-01-02T13:54:35.371Z",
+      "language": "python",
+      "lines": 52
     }
   }
 }

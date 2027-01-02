@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**21** solved · 20 problems · 0 labs · 0 math · 1 intuition
+**22** solved · 21 problems · 0 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -17,6 +17,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [GPU Ops:Byte Ratio Calculation from Spec Sheet](https://www.deep-ml.com/problems/421) | easy | 2026-12-29 | [solution](problems/0421-gpu-ops-byte-ratio-calculation-from-spec-sheet) |
 | [KV Cache Size Estimator for MLA vs MHA vs GQA](https://www.deep-ml.com/problems/1012) | easy | 2027-01-02 | [solution](problems/1012-kv-cache-size-estimator-for-mla-vs-mha-vs-gqa) |
 | [Prefix Cache Hit Rate Calculator](https://www.deep-ml.com/problems/434) | easy | 2027-01-02 | [solution](problems/0434-prefix-cache-hit-rate-calculator) |
+| [Autoscaling Replica Simulator with SLA Tracking](https://www.deep-ml.com/problems/449) | medium | 2027-01-02 | [solution](problems/0449-autoscaling-replica-simulator-with-sla-tracking) |
 | [Cache-Aware Request Routing Across Replicas](https://www.deep-ml.com/problems/437) | medium | 2027-01-02 | [solution](problems/0437-cache-aware-request-routing-across-replicas) |
 | [Chunked Prefill Scheduling Alongside Decode](https://www.deep-ml.com/problems/441) | medium | 2027-01-02 | [solution](problems/0441-chunked-prefill-scheduling-alongside-decode) |
 | [Classify LLM Prefill vs Decode as Compute-Bound or Memory-Bound](https://www.deep-ml.com/problems/417) | medium | 2026-12-29 | [solution](problems/0417-classify-llm-prefill-vs-decode-as-compute-bound-or-memory-bound) |

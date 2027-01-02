@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:08:29.264Z",
+  "generated_at": "2027-01-02T13:50:38.185Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -260,6 +260,19 @@
       "last_pushed_at": "2027-01-02T11:08:28.143Z",
       "language": "python",
       "lines": 40
+    },
+    "problem:497": {
+      "kind": "problem",
+      "id": "497",
+      "title": "Preemption Strategies: Swapping vs Recomputation",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/497",
+      "path": "problems/0497-preemption-strategies-swapping-vs-recomputation",
+      "first_solved_at": "2027-01-02T13:50:36.974Z",
+      "last_pushed_at": "2027-01-02T13:50:36.974Z",
+      "language": "python",
+      "lines": 53
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**23** solved · 22 problems · 0 labs · 0 math · 1 intuition
+**24** solved · 23 problems · 0 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -25,6 +25,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Continuous Batching vs Static Batching Throughput Comparison](https://www.deep-ml.com/problems/452) | medium | 2026-12-29 | [solution](problems/0452-continuous-batching-vs-static-batching-throughput-comparison) |
 | [Derivative of Cross-Entropy Loss w.r.t. Logits](https://www.deep-ml.com/problems/220) | medium | 2026-12-31 | [solution](problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits) |
 | [Estimate KV Cache Size from Model Config](https://www.deep-ml.com/problems/418) | medium | 2026-12-29 | [solution](problems/0418-estimate-kv-cache-size-from-model-config) |
+| [Implement INT8 Quantization](https://www.deep-ml.com/problems/294) | medium | 2027-01-02 | [solution](problems/0294-implement-int8-quantization) |
 | [Implement Request Batching for Inference](https://www.deep-ml.com/problems/297) | medium | 2027-01-02 | [solution](problems/0297-implement-request-batching-for-inference) |
 | [Kernel Fusion Memory Savings Calculator](https://www.deep-ml.com/problems/424) | medium | 2027-01-02 | [solution](problems/0424-kernel-fusion-memory-savings-calculator) |
 | [KV Cache for Efficient Autoregressive Attention](https://www.deep-ml.com/problems/376) | medium | 2026-12-31 | [solution](problems/0376-kv-cache-for-efficient-autoregressive-attention) |

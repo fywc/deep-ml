@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:34:43.607Z",
+  "generated_at": "2027-01-02T08:48:32.682Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -234,6 +234,19 @@
       "last_pushed_at": "2027-01-02T08:34:39.871Z",
       "language": "python",
       "lines": 72
+    },
+    "problem:441": {
+      "kind": "problem",
+      "id": "441",
+      "title": "Chunked Prefill Scheduling Alongside Decode",
+      "difficulty": "medium",
+      "category": "MLOps",
+      "url": "https://www.deep-ml.com/problems/441",
+      "path": "problems/0441-chunked-prefill-scheduling-alongside-decode",
+      "first_solved_at": "2027-01-02T08:48:29.152Z",
+      "last_pushed_at": "2027-01-02T08:48:29.152Z",
+      "language": "python",
+      "lines": 73
     }
   }
 }

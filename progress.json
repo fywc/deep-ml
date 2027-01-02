@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:54:36.304Z",
+  "generated_at": "2027-01-02T13:59:32.796Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -286,6 +286,19 @@
       "last_pushed_at": "2027-01-02T13:54:35.371Z",
       "language": "python",
       "lines": 52
+    },
+    "problem:424": {
+      "kind": "problem",
+      "id": "424",
+      "title": "Kernel Fusion Memory Savings Calculator",
+      "difficulty": "medium",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/424",
+      "path": "problems/0424-kernel-fusion-memory-savings-calculator",
+      "first_solved_at": "2027-01-02T13:59:27.714Z",
+      "last_pushed_at": "2027-01-02T13:59:27.714Z",
+      "language": "python",
+      "lines": 54
     }
   }
 }
